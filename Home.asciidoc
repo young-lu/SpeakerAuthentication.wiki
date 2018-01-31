@@ -41,3 +41,10 @@
 * trained with acoustic files and corresponding text; no manually input lexicon or text normalization
 
 * as of December 2017 Okay Google cannot learn the correct spellings of rarely used words such as proper nouns
+
+
+***
+https://en.wikipedia.org/wiki/Google_Now#References
+https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41939.pdf
+https://arxiv.org/pdf/1505.06427.pdf
+https://machinelearning.apple.com/2017/10/01/hey-siri.html
